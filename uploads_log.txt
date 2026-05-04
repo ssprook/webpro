@@ -1,0 +1,8 @@
+[2026-05-04 19:33:35] FAILED - Titre: java | Fichier: 69f8d86f686c2_POO_java__part5__1_.pdf | Message: Début upload database (stockage en BDD) (utilisateur: ssprook)
+[2026-05-04 19:33:35] FAILED - Titre: java | Fichier: 69f8d86f686c2_POO_java__part5__1_.pdf | Message: Erreur BDD: SQLSTATE[08S01]: Communication link failure: 1153 Got a packet bigger than 'max_allowed_packet' bytes (utilisateur: ssprook)
+[2026-05-04 19:34:15] FAILED - Titre: java | Fichier: 69f8d8978bd20_POO_java__part4.pdf | Message: Début upload database (stockage en BDD) (utilisateur: ssprook)
+[2026-05-04 19:34:15] FAILED - Titre: java | Fichier: 69f8d8978bd20_POO_java__part4.pdf | Message: Erreur BDD: SQLSTATE[08S01]: Communication link failure: 1153 Got a packet bigger than 'max_allowed_packet' bytes (utilisateur: ssprook)
+[2026-05-04 19:34:45] FAILED - Titre: java | Fichier: 69f8d8b5e9519_POO_java__part5__1_.pdf | Message: Début upload database (stockage en BDD) (utilisateur: ssprook)
+[2026-05-04 19:34:46] FAILED - Titre: java | Fichier: 69f8d8b5e9519_POO_java__part5__1_.pdf | Message: Erreur BDD: SQLSTATE[08S01]: Communication link failure: 1153 Got a packet bigger than 'max_allowed_packet' bytes (utilisateur: ssprook)
+[2026-05-04 19:34:55] FAILED - Titre: java | Fichier: 69f8d8bf706ed_69f8ca2c103f1_GITEX_AFRICA__1_.pdf | Message: Début upload database (stockage en BDD) (utilisateur: ssprook)
+[2026-05-04 19:34:55] SUCCESS - Titre: java | Fichier: 69f8d8bf706ed_69f8ca2c103f1_GITEX_AFRICA__1_.pdf | Message: Upload database réussi - 645959 octets stockés en BDD (utilisateur: ssprook)
